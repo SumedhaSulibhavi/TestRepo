@@ -1,0 +1,11 @@
+C:\Users\sumed\source\repos\GroceryAppication\GroceryApp.Model\bin\Debug\net10.0\GroceryApp.Model.deps.json
+C:\Users\sumed\source\repos\GroceryAppication\GroceryApp.Model\bin\Debug\net10.0\GroceryApp.Model.dll
+C:\Users\sumed\source\repos\GroceryAppication\GroceryApp.Model\bin\Debug\net10.0\GroceryApp.Model.pdb
+C:\Users\sumed\source\repos\GroceryAppication\GroceryApp.Model\obj\Debug\net10.0\GroceryApp.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sumed\source\repos\GroceryAppication\GroceryApp.Model\obj\Debug\net10.0\GroceryApp.Model.AssemblyInfoInputs.cache
+C:\Users\sumed\source\repos\GroceryAppication\GroceryApp.Model\obj\Debug\net10.0\GroceryApp.Model.AssemblyInfo.cs
+C:\Users\sumed\source\repos\GroceryAppication\GroceryApp.Model\obj\Debug\net10.0\GroceryApp.Model.csproj.CoreCompileInputs.cache
+C:\Users\sumed\source\repos\GroceryAppication\GroceryApp.Model\obj\Debug\net10.0\GroceryApp.Model.dll
+C:\Users\sumed\source\repos\GroceryAppication\GroceryApp.Model\obj\Debug\net10.0\refint\GroceryApp.Model.dll
+C:\Users\sumed\source\repos\GroceryAppication\GroceryApp.Model\obj\Debug\net10.0\GroceryApp.Model.pdb
+C:\Users\sumed\source\repos\GroceryAppication\GroceryApp.Model\obj\Debug\net10.0\ref\GroceryApp.Model.dll

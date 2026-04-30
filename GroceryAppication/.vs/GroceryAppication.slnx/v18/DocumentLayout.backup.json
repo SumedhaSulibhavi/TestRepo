@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{26B08BC5-112C-CFA1-70C0-BF3D9F1D5F06}|GroceryAppWebAPI\\GroceryAppWebAPI.csproj|c:\\users\\sumed\\source\\repos\\groceryappication\\groceryappwebapi\\controllers\\grocerycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26B08BC5-112C-CFA1-70C0-BF3D9F1D5F06}|GroceryAppWebAPI\\GroceryAppWebAPI.csproj|solutionrelative:groceryappwebapi\\controllers\\grocerycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66254FD-A33B-986B-A338-43FD5C59318F}|GroceryApp.DAL\\GroceryApp.DAL.csproj|c:\\users\\sumed\\source\\repos\\groceryappication\\groceryapp.dal\\groceryapplicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66254FD-A33B-986B-A338-43FD5C59318F}|GroceryApp.DAL\\GroceryApp.DAL.csproj|solutionrelative:groceryapp.dal\\groceryapplicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26B08BC5-112C-CFA1-70C0-BF3D9F1D5F06}|GroceryAppWebAPI\\GroceryAppWebAPI.csproj|c:\\users\\sumed\\source\\repos\\groceryappication\\groceryappwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26B08BC5-112C-CFA1-70C0-BF3D9F1D5F06}|GroceryAppWebAPI\\GroceryAppWebAPI.csproj|solutionrelative:groceryappwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26B08BC5-112C-CFA1-70C0-BF3D9F1D5F06}|GroceryAppWebAPI\\GroceryAppWebAPI.csproj|c:\\users\\sumed\\source\\repos\\groceryappication\\groceryappwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{26B08BC5-112C-CFA1-70C0-BF3D9F1D5F06}|GroceryAppWebAPI\\GroceryAppWebAPI.csproj|solutionrelative:groceryappwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26B08BC5-112C-CFA1-70C0-BF3D9F1D5F06}|GroceryAppWebAPI\\GroceryAppWebAPI.csproj|c:\\users\\sumed\\source\\repos\\groceryappication\\groceryappwebapi\\groceryappwebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{26B08BC5-112C-CFA1-70C0-BF3D9F1D5F06}|GroceryAppWebAPI\\GroceryAppWebAPI.csproj|solutionrelative:groceryappwebapi\\groceryappwebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26B08BC5-112C-CFA1-70C0-BF3D9F1D5F06}|GroceryAppWebAPI\\GroceryAppWebAPI.csproj|c:\\users\\sumed\\source\\repos\\groceryappication\\groceryappwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{26B08BC5-112C-CFA1-70C0-BF3D9F1D5F06}|GroceryAppWebAPI\\GroceryAppWebAPI.csproj|solutionrelative:groceryappwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11D361D-9DCC-317B-DCA4-8F24E4393687}|GroceryApp.Service\\GroceryApp.Service.csproj|c:\\users\\sumed\\source\\repos\\groceryappication\\groceryapp.service\\groceryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11D361D-9DCC-317B-DCA4-8F24E4393687}|GroceryApp.Service\\GroceryApp.Service.csproj|solutionrelative:groceryapp.service\\groceryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26B08BC5-112C-CFA1-70C0-BF3D9F1D5F06}|GroceryAppWebAPI\\GroceryAppWebAPI.csproj|c:\\users\\sumed\\source\\repos\\groceryappication\\groceryappwebapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26B08BC5-112C-CFA1-70C0-BF3D9F1D5F06}|GroceryAppWebAPI\\GroceryAppWebAPI.csproj|solutionrelative:groceryappwebapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26B08BC5-112C-CFA1-70C0-BF3D9F1D5F06}|GroceryAppWebAPI\\GroceryAppWebAPI.csproj|c:\\users\\sumed\\source\\repos\\groceryappication\\groceryappwebapi\\helpers\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26B08BC5-112C-CFA1-70C0-BF3D9F1D5F06}|GroceryAppWebAPI\\GroceryAppWebAPI.csproj|solutionrelative:groceryappwebapi\\helpers\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B813DC20-9136-8219-5DF1-296540DB28E2}|GroceryApp.Model\\GroceryApp.Model.csproj|c:\\users\\sumed\\source\\repos\\groceryappication\\groceryapp.model\\grocerymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B813DC20-9136-8219-5DF1-296540DB28E2}|GroceryApp.Model\\GroceryApp.Model.csproj|solutionrelative:groceryapp.model\\grocerymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B813DC20-9136-8219-5DF1-296540DB28E2}|GroceryApp.Model\\GroceryApp.Model.csproj|c:\\users\\sumed\\source\\repos\\groceryappication\\groceryapp.model\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B813DC20-9136-8219-5DF1-296540DB28E2}|GroceryApp.Model\\GroceryApp.Model.csproj|solutionrelative:groceryapp.model\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B813DC20-9136-8219-5DF1-296540DB28E2}|GroceryApp.Model\\GroceryApp.Model.csproj|c:\\users\\sumed\\source\\repos\\groceryappication\\groceryapp.model\\categorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B813DC20-9136-8219-5DF1-296540DB28E2}|GroceryApp.Model\\GroceryApp.Model.csproj|solutionrelative:groceryapp.model\\categorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GroceryAppWebAPI.http",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryAppWebAPI\\GroceryAppWebAPI.http",
+              "RelativeDocumentMoniker": "GroceryAppWebAPI\\GroceryAppWebAPI.http",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryAppWebAPI\\GroceryAppWebAPI.http",
+              "RelativeToolTip": "GroceryAppWebAPI\\GroceryAppWebAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-21T16:04:00.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryAppWebAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "GroceryAppWebAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryAppWebAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "GroceryAppWebAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-21T05:32:29.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryAppWebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "GroceryAppWebAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryAppWebAPI\\appsettings.json",
+              "RelativeToolTip": "GroceryAppWebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-21T05:08:19.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryAppWebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "GroceryAppWebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryAppWebAPI\\Program.cs",
+              "RelativeToolTip": "GroceryAppWebAPI\\Program.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAIkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T05:05:39.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryAppWebAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "GroceryAppWebAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryAppWebAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "GroceryAppWebAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T05:04:59.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryAppWebAPI\\Helpers\\JwtService.cs",
+              "RelativeDocumentMoniker": "GroceryAppWebAPI\\Helpers\\JwtService.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryAppWebAPI\\Helpers\\JwtService.cs",
+              "RelativeToolTip": "GroceryAppWebAPI\\Helpers\\JwtService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAADwvyAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T05:03:11.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GroceryController.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryAppWebAPI\\Controllers\\GroceryController.cs",
+              "RelativeDocumentMoniker": "GroceryAppWebAPI\\Controllers\\GroceryController.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryAppWebAPI\\Controllers\\GroceryController.cs",
+              "RelativeToolTip": "GroceryAppWebAPI\\Controllers\\GroceryController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAuwCwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T06:08:36.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GroceryService.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryApp.Service\\GroceryService.cs",
+              "RelativeDocumentMoniker": "GroceryApp.Service\\GroceryService.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryApp.Service\\GroceryService.cs",
+              "RelativeToolTip": "GroceryApp.Service\\GroceryService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwCIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:39:05.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GroceryApplicationContext.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryApp.DAL\\GroceryApplicationContext.cs",
+              "RelativeDocumentMoniker": "GroceryApp.DAL\\GroceryApplicationContext.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryApp.DAL\\GroceryApplicationContext.cs",
+              "RelativeToolTip": "GroceryApp.DAL\\GroceryApplicationContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:18:59.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CategoryModel.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryApp.Model\\CategoryModel.cs",
+              "RelativeDocumentMoniker": "GroceryApp.Model\\CategoryModel.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryApp.Model\\CategoryModel.cs",
+              "RelativeToolTip": "GroceryApp.Model\\CategoryModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:15:11.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryApp.Model\\UserModel.cs",
+              "RelativeDocumentMoniker": "GroceryApp.Model\\UserModel.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryApp.Model\\UserModel.cs",
+              "RelativeToolTip": "GroceryApp.Model\\UserModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:10:29.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GroceryModel.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryApp.Model\\GroceryModel.cs",
+              "RelativeDocumentMoniker": "GroceryApp.Model\\GroceryModel.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\GroceryAppication\\GroceryApp.Model\\GroceryModel.cs",
+              "RelativeToolTip": "GroceryApp.Model\\GroceryModel.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswBYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T05:07:39.323Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

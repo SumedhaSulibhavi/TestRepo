@@ -1,0 +1,29 @@
+@Grocery_HostAddress = http://localhost:5023
+
+###
+### 1. Test basic API (optional)
+GET {{Grocery_HostAddress}}/weatherforecast
+Accept: application/json
+
+###
+### 2. Login to get token
+
+
+# @name login
+POST {{Grocery_HostAddress}}/Auth/login
+Content-Type: application/json
+
+{
+  "username": "admin"
+}
+
+###
+@authToken = {{login.response.body.token}}
+
+###
+GET {{Grocery_HostAddress}}/Grocery/User?userId=2
+Authorization: Bearer {{authToken}}
+
+###
+GET {{Grocery_HostAddress}}/Grocery/next15days
+Authorization: Bearer {{authToken}}
