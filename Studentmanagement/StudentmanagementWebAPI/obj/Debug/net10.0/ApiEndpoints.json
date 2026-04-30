@@ -1,0 +1,110 @@
+[
+  {
+    "ContainingType": "StudentmanagementWebAPI.Controllers.CrudOperationController",
+    "Method": "Index",
+    "RelativePath": "CrudOperation",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StudentmanagementWebAPI.Controllers.HomeController",
+    "Method": "GetFirst",
+    "RelativePath": "Home/first",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StudentmanagementWebAPI.Controllers.HomeController",
+    "Method": "GetFourth",
+    "RelativePath": "Home/fourth",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "course",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StudentmanagementWebAPI.Controllers.HomeController",
+    "Method": "GetSecond",
+    "RelativePath": "Home/second",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StudentmanagementWebAPI.Controllers.HomeController",
+    "Method": "GetThird",
+    "RelativePath": "Home/third",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StudentmanagementWebAPI.Controllers.StudentInfoController",
+    "Method": "Index",
+    "RelativePath": "StudentInfo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "EndpointName": "GetStudentInfo"
+  },
+  {
+    "ContainingType": "StudentmanagementWebAPI.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[StudentmanagementWebAPI.WeatherForecast, StudentmanagementWebAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  },
+  {
+    "ContainingType": "StudentManagementWebAPI.Controllers.WorkItemController",
+    "Method": "SortedDescending",
+    "RelativePath": "WorkItem/OrderByDesc",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StudentManagementWebAPI.Controllers.WorkItemController",
+    "Method": "GetWorkItems",
+    "RelativePath": "WorkItem/WorkItem",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,282 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\controllers\\workitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\controllers\\workitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\model\\workitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\model\\workitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\studentmanagementwebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\studentmanagementwebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\model\\workitemdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\model\\workitemdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\model\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\model\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\model\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\model\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\model\\userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\model\\userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\model\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\model\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\model\\userlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\model\\userlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\model\\useraudit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\model\\useraudit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\model\\useraddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\model\\useraddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\model\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\model\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\studentmanagementwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\studentmanagementwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|c:\\users\\sumed\\source\\repos\\studentmanagement\\studentmanagementwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7A100284-E173-EDB2-AA11-018E711E4633}|StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj|solutionrelative:studentmanagementwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserAddress.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\UserAddress.cs",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\Model\\UserAddress.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\UserAddress.cs",
+              "RelativeToolTip": "StudentmanagementWebAPI\\Model\\UserAddress.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwBcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T18:22:05.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserInfo.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\UserInfo.cs",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\Model\\UserInfo.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\UserInfo.cs",
+              "RelativeToolTip": "StudentmanagementWebAPI\\Model\\UserInfo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T18:01:33.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserLog.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\UserLog.cs",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\Model\\UserLog.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\UserLog.cs",
+              "RelativeToolTip": "StudentmanagementWebAPI\\Model\\UserLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T18:14:18.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\Role.cs",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\Model\\Role.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\Role.cs",
+              "RelativeToolTip": "StudentmanagementWebAPI\\Model\\Role.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T18:11:51.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\UserRole.cs",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\Model\\UserRole.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\UserRole.cs",
+              "RelativeToolTip": "StudentmanagementWebAPI\\Model\\UserRole.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T18:12:38.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Feedback.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\Feedback.cs",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\Model\\Feedback.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\Feedback.cs",
+              "RelativeToolTip": "StudentmanagementWebAPI\\Model\\Feedback.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T18:31:27.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentmanagementWebAPI.http",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\StudentmanagementWebAPI.http",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\StudentmanagementWebAPI.http",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\StudentmanagementWebAPI.http",
+              "RelativeToolTip": "StudentmanagementWebAPI\\StudentmanagementWebAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-04T12:36:54.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WorkItemController.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Controllers\\WorkItemController.cs",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\Controllers\\WorkItemController.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Controllers\\WorkItemController.cs",
+              "RelativeToolTip": "StudentmanagementWebAPI\\Controllers\\WorkItemController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAswB4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T12:03:52.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserAudit.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\UserAudit.cs",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\Model\\UserAudit.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\UserAudit.cs",
+              "RelativeToolTip": "StudentmanagementWebAPI\\Model\\UserAudit.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T18:30:05.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WorkItem.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\WorkItem.cs",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\Model\\WorkItem.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\WorkItem.cs",
+              "RelativeToolTip": "StudentmanagementWebAPI\\Model\\WorkItem.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T05:21:05.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "StudentmanagementWebAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T13:15:30.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WorkItemDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\WorkItemDBContext.cs",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\Model\\WorkItemDBContext.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\WorkItemDBContext.cs",
+              "RelativeToolTip": "StudentmanagementWebAPI\\Model\\WorkItemDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T12:07:23.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\UserProfile.cs",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\Model\\UserProfile.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Model\\UserProfile.cs",
+              "RelativeToolTip": "StudentmanagementWebAPI\\Model\\UserProfile.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T18:27:17.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StudentmanagementWebAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj",
+              "RelativeToolTip": "StudentmanagementWebAPI\\StudentmanagementWebAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-08T10:06:23.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\WeatherForecast.cs",
+              "RelativeToolTip": "StudentmanagementWebAPI\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T12:13:16.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "StudentmanagementWebAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\sumed\\source\\repos\\Studentmanagement\\StudentmanagementWebAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "StudentmanagementWebAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T05:28:16.611Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
