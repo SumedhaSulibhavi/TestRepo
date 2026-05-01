@@ -1,0 +1,17 @@
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\bin\Debug\net10.0\Registration.Service.deps.json
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\bin\Debug\net10.0\Registration.Service.dll
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\bin\Debug\net10.0\Registration.Service.pdb
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\bin\Debug\net10.0\Registration.DAL.dll
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\bin\Debug\net10.0\Registration.Model.dll
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\bin\Debug\net10.0\Registration.DAL.pdb
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\bin\Debug\net10.0\Registration.Model.pdb
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\obj\Debug\net10.0\Registration.Service.csproj.AssemblyReference.cache
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\obj\Debug\net10.0\Registration.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\obj\Debug\net10.0\Registration.Service.AssemblyInfoInputs.cache
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\obj\Debug\net10.0\Registration.Service.AssemblyInfo.cs
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\obj\Debug\net10.0\Registration.Service.csproj.CoreCompileInputs.cache
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\obj\Debug\net10.0\Registra.22A603E7.Up2Date
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\obj\Debug\net10.0\Registration.Service.dll
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\obj\Debug\net10.0\refint\Registration.Service.dll
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\obj\Debug\net10.0\Registration.Service.pdb
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Service\obj\Debug\net10.0\ref\Registration.Service.dll

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Registration.DAL/Registration.DAL.csproj" />
+  <Project Path="Registration.Model/Registration.Model.csproj" />
+  <Project Path="Registration.Service/Registration.Service.csproj" />
+  <Project Path="RegistrationAPI/RegistrationAPI.csproj" />
+</Solution>

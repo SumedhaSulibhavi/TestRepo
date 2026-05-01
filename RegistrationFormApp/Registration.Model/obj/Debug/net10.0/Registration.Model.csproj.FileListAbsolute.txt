@@ -1,0 +1,11 @@
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Model\bin\Debug\net10.0\Registration.Model.deps.json
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Model\bin\Debug\net10.0\Registration.Model.dll
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Model\bin\Debug\net10.0\Registration.Model.pdb
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Model\obj\Debug\net10.0\Registration.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Model\obj\Debug\net10.0\Registration.Model.AssemblyInfoInputs.cache
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Model\obj\Debug\net10.0\Registration.Model.AssemblyInfo.cs
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Model\obj\Debug\net10.0\Registration.Model.csproj.CoreCompileInputs.cache
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Model\obj\Debug\net10.0\Registration.Model.dll
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Model\obj\Debug\net10.0\refint\Registration.Model.dll
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Model\obj\Debug\net10.0\Registration.Model.pdb
+C:\Users\sumed\source\repos\RegistrationFormApp\Registration.Model\obj\Debug\net10.0\ref\Registration.Model.dll
